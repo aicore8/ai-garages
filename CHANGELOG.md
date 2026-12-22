@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.4](https://github.com/aicore8/ai-garages/compare/v0.3.3...v0.3.4) (2026-12-22)
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([fc50631](https://github.com/aicore8/ai-garages/commit/fc50631d2c525be9503db8fd64274db2979c02cb))
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([3ca322d](https://github.com/aicore8/ai-garages/commit/3ca322d319ea099eaaf52fd4681fcdd1e1e82c2f))
+* **rules:** match the note to the current code ([43b9052](https://github.com/aicore8/ai-garages/commit/43b90526d581727444d61c4f7bbca07b42e7c528))
+
 ## [0.3.3](https://github.com/aicore8/ai-garages/compare/v0.3.2...v0.3.3) (2026-11-18)
 
 
