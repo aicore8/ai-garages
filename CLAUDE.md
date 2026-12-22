@@ -1,6 +1,6 @@
 # ai-garages
 
-Garages from the admin panel: public garages for owned vehicles, job and gang garages for their fleet, impound lots for vehicles lost in the world (fee). Park while driving inside the area, open the list on foot. Depends on ai-core (characters, jobs, money, prompts, admin panel) and ai-vehicles (storage, spawning).
+Garages from the admin panel: public garages for owned vehicles, job and gang garages for their fleet, impound lots for vehicles lost in the world (fee). Park while driving inside the area, open the list on foot. Depends on ai-core (characters, jobs, money, admin panel), ai-lib's UI (prompts) and ai-vehicles (storage, spawning).
 
 ## Decisions
 
